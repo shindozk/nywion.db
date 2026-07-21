@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.tgz
+
+.DS_Store
+Thumbs.db
+
+*.log
+npm-debug.log*
+
+coverage/
+.nyc_output/
+
+.env
+.env.*

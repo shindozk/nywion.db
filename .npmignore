@@ -1,0 +1,16 @@
+dist/
+test/
+scripts/
+docs/
+
+tsconfig.json
+tsup.config.ts
+vitest.config.ts
+.gitignore
+.eslintrc*
+.prettierrc*
+
+*.tgz
+*.log
+coverage/
+.nyc_output/
